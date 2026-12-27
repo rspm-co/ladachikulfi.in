@@ -1,0 +1,11 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<FilesMatch "(?i)^(error_log|desktop\.ini|.*\.(sql|zip|bak|log|env)|ladachi-db\.php)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^includes/ - [F,L]
+</IfModule>

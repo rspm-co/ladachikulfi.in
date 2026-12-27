@@ -1,0 +1,7 @@
+ladachi-db.php
+.env*
+*.zip
+*.log
+error_log
+desktop.ini
+.DS_Store
