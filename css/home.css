@@ -48,8 +48,9 @@ h2{font-size:clamp(40px,4.8vw,72px);margin-top:16px}
 .tile span{color:var(--berry)}
 .split{grid-template-columns:1fr 1fr;gap:8%;padding-bottom:100px}
 .split img{border-radius:32px;width:100%;object-fit:cover;aspect-ratio:1.25}
-.partner .split{padding:65px 0;grid-template-columns:55% 1fr}
-.partner img{object-fit:contain;aspect-ratio:1}
+.partner .wrap{padding:65px 0;text-align:center;max-width:820px}
+.partner p{margin-inline:auto;max-width:560px}
+.partner .actions,.partner .label{justify-content:center}
 footer{background:var(--ink);color:var(--paper);padding:48px 0}
 footer h2{margin:0;font-size:42px}
 footer .row:first-child{font-size:20px;margin-bottom:35px;padding-bottom:35px;border-bottom:1px solid #ffffff44}
@@ -77,7 +78,7 @@ header .pill{margin-left:auto;font-size:13px;padding:10px 15px;gap:10px}
 #toggle{display:block;font-size:24px}
 nav{display:none;position:absolute;top:100%;left:0;right:0;padding:22px;background:var(--paper);border-radius:18px;box-shadow:0 10px 30px #41133222}
 nav.open{display:flex;flex-direction:column}
-.hero,.split,.partner .split{grid-template-columns:1fr;gap:36px}
+.hero,.split{grid-template-columns:1fr;gap:36px}
 .hero{text-align:center;padding:30px 0}
 .hero .label,.hero .actions{justify-content:center}
 h1{font-size:clamp(44px,14vw,88px);margin:15px 0}
@@ -85,11 +86,10 @@ p{font-size:16px;margin:16px 0 24px}
 .hero p{margin-inline:auto}
 .showcase{width:min(100%,480px);margin:auto}
 .controls{margin-top:12px}
-.block,.partner .split{padding:40px 0}
+.block,.partner .wrap{padding:40px 0}
 .grid{gap:26px 14px;margin-top:24px}
 .row{gap:16px}
 .split img{max-width:490px;margin:auto}
-.partner img{width:65%}
 footer .row{align-items:flex-start;flex-direction:column}
 .tile strong{margin-top:10px}
 dialog{padding:24px}

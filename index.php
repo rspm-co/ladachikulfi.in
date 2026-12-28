@@ -6,7 +6,7 @@
     <title>Ladachi Kulfi | Kulfi, Mastani &amp; Ice Cream in Pune</title>
     <meta name="description" content="Explore Ladachi Kulfi’s kulfis, mastanis, ice cream scoops and special dishes. Meet the Pune team and enquire about opening a franchise.">
     <link rel="icon" href="images/logo/favicon.png">
-    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/home.css?v=franchise-center">
     <script defer src="js/home.js?v=red-peru"></script>
 </head>
 <body>
@@ -75,13 +75,12 @@
     <a class="text" href="about.php">Read our story ↗</a></div>
 </section>
 <section class="partner">
-    <div class="wrap split">
+    <div class="wrap">
         <div><div class="label">Franchise opportunities</div>
         <h2>Bring Ladachi Kulfi to your city.</h2>
         <p>Tell us where you’d like to open a shop. Our team will get in touch to discuss the next steps.</p>
         <div class="actions"><a class="pill" href="franchise.php" data-enquire>Enquire now <span>↗</span></a>
         <a class="text" href="ladachi-kulfi-franchise-manual.pdf">Franchise manual (PDF)</a></div></div>
-        <img src="images/main-images/ice3.png" alt="Ladachi Kulfi ice cream cart">
     </div>
 </section>
 </main>
