@@ -1,493 +1,111 @@
-<!DOCTYPE html>
-
-<html lang="zxx">
-
-
+<!doctype html>
+<html lang="en">
 <head>
-	<meta charset="utf-8" />
-	<title>Ladachi Kulfi</title>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
-	<meta name="MobileOptimized" content="320" />
-
-	<link rel="stylesheet" type="text/css" href="css/animate.css" />
-	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-	<link rel="stylesheet" type="text/css" href="css/fonts.css" />
-	<link rel="stylesheet" type="text/css" href="css/flaticon.css" />
-	<link rel="stylesheet" type="text/css" href="css/fullpage.min.css" />
-	<link rel="stylesheet" type="text/css" href="css/demo.css" />
-	<link rel="stylesheet" type="text/css" href="css/owl.carousel.css" />
-	<link rel="stylesheet" type="text/css" href="css/owl.theme.default.css" />
-	<link rel="stylesheet" type="text/css" href="css/magnific-popup.css" />
-
-	<link href="font-awesome/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="stylesheet" type="text/css" href="css/style.css" />
-	<link rel="stylesheet" type="text/css" href="css/responsive.css" />
-	<link href="css/lightbox.css" rel="stylesheet" media="screen">
-	<link rel="shortcut icon" type="image/png" href="images/logo/favicon.png" />
-	<link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ladachi Kulfi | Kulfi, Mastani &amp; Ice Cream in Pune</title>
+    <meta name="description" content="Explore Ladachi Kulfi’s kulfis, mastanis, ice cream scoops and special dishes. Meet the Pune team and enquire about opening a franchise.">
+    <link rel="icon" href="images/logo/favicon.png">
+    <link rel="stylesheet" href="css/home.css">
+    <script defer src="js/home.js"></script>
 </head>
+<body>
+<main><div class="intro">
+    <header class="wrap">
+        <a href="index.php" aria-label="Ladachi Kulfi home"><img class="logo" src="images/logo/logo.png" alt="Ladachi Kulfi"></a>
+        <nav id="links" aria-label="Main">
+            <a href="index.php" aria-current="page">Home</a>
+            <a href="#menu">Our menu</a>
+            <a href="#story">Our story</a>
+            <a href="award.php">Awards</a>
+            <a href="contact.php">Contact</a>
+        </nav>
+        <a class="pill" href="franchise.php" data-enquire>Open a franchise <span>↗</span></a>
+        <button id="toggle" aria-controls="links" aria-expanded="false" aria-label="Toggle menu">☰</button>
+    </header>
 
-<body class="demo-3">
-
-<?php include("includes/header.php"); ?>
-
-	<!-- ck navigation wrapper End -->
-	<!-- ck fullpage wrapper start -->
-	<div id="fullpage" class="fullpage-default">
-		<div class="ck_header_main_wrapper section animated-row" data-section="section1">
-			<div class="container">
-				<div class="row">
-					<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 align-self-center ck_about_img_cont_wrapper">
-						<div class="ck_heading_wrapper">
-								<h4>Ladachi Kulfi</h4>
-								<h3 class="animate" data-animate="fadeInUp">Customers Delight</h3>
-							</div>
-
-						<div class="ck_slider_top_content float_left">
-
-							<p class="animate" data-animate="fadeInUp">As the mercury level rises, so rises the scorching heat of the summer and sweating sensation. It is at times like these that one remembers the cool food and beverages. As the rays of the sun begin to intensify, the throat becomes dry and one begins to yearn for the feel of coolness. Yet, in today’s time, it is possible to enjoy these foods not only during the summer but all around the year. As a result, such outlets are frequented to assuage the heat as well as chatting and enjoying the best of the cool varieties.</p>
-							<ul class="animate" data-animate="fadeInUp">
-								<li><a href="about.php">read more</a>
-								</li>
-
-							</ul>
-						</div>
-					</div>
-					<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 align-self-center">
-						<div class="ck_main_slider_img float_left animate" data-animate="fadeInUp">
-							<img src="images/main-images/ice1.png" alt="img">
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div class="ck_about_main_wrapper section animated-row float_left" data-section="section2">
-			<div class="container">
-				<div class="row">
-					<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 align-self-center d-none d-sm-none d-md-none d-lg-block d-xl-block">
-						<div class="ck_about_img_wrapper float_left">
-							<img src="images/main-images/ice2.png" alt="img" class="animate" data-animate="fadeInUp">
-						</div>
-					</div>
-					<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 align-self-center">
-						<div class="ck_about_img_cont_wrapper float_left animate" data-animate="fadeInUp">
-							<div class="ck_heading_wrapper">
-								<h4>Our  About us</h4>
-								<h3>The New Identity</h3>
-							</div>
-							<p>
-							The lion's share in giving this recognition to kulfi goes to Ladachi Kulfi! The brand Ladachi Kulfi
-							has succeeded in giving a facelift to the meager and indigenous kulfi. Behind it stands immense hard work of Rahul Papal.
-							</p>
-
-							<p class="p-margin p-0">
-							Rahul Papal and his Ladachi Kulfi have succeeded in popularizing the common kulfi on the strength of innovation and experiments.
-							That too within a year.
-							</p>
-
-							<!-- <h5>Rahul Papal</h5>
-							<h6>Manager</h6> -->
-						</div>
-						<div class="ck_offer_btn float_left">	<a href="about.php">Read More</a>
-							</div>
-					</div>
-
-				</div>
-			</div>
-		</div>
-
-		<!-- <div class="ck_about_main_wrapper section animated-row float_left" data-section="section2">
-			<div class="container">
-				<div class="row">
-
-					<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 align-self-center">
-						<div class="ck_about_img_cont_wrapper float_left animate" data-animate="fadeInUp">
-							<div class="ck_heading_wrapper">
-								<h4>special offer</h4>
-								<h3>What We Offer</h3>
-							</div>
-							<p>
-							The lion's share in giving this recognition to kulfi goes to Ladachi Kulfi! The brand Ladachi Kulfi
-							has succeeded in giving a facelift to the meager and indigenous kulfi. Behind it stands immense hard work of Rahul Papal.
-							</p>
-
-							<p class="p-margin p-0">
-							Rahul Papal and his Ladachi Kulfi have succeeded in popularizing the common kulfi on the strength of innovation and experiments.
-							That too within a year.
-							</p>
-
-
-						</div>
-
-					</div>
-
-					<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 align-self-center d-none d-sm-none d-md-none d-lg-block d-xl-block">
-						<div class="ck_about_img_wrapper float_left">
-						<img src="images/main-images/ice3.png" alt="img" class="animate" data-animate="fadeInUp">
-						</div>
-					</div>
-
-				</div>
-			</div>
-		</div> -->
-
-
-
-		<!--<div class="ck_gallery_main_wrapper section animated-row float_left" data-section="section4">-->
-		<!--	<div class="container">-->
-		<!--		<div class="row">-->
-		<!--			<div class="col-md-12 align-self-center">-->
-		<!--				<div class="ck_offer_img_cont_wrapper ck_gallery_img_cont_wrapper float_left animate" data-animate="fadeInUp">-->
-		<!--					<div class="ck_heading_wrapper ck_heading_center_wrapper float_left">-->
-		<!--						<h4>our gallery</h4>-->
-		<!--						<h3>Ice Cream Gallery</h3>-->
-		<!--					</div>-->
-		<!--				</div>-->
-		<!--				<div class="ck_gallery_slider_wrapper float_left animate" data-animate="fadeInUp">-->
-		<!--					<div class="owl-carousel owl-theme">-->
-		<!--						<div class="item">-->
-		<!--							<div class="ck_gallery_box_main_wrapper float_left">-->
-		<!--								<img src="images/product/kulfi/chikoo-kulfi.jpg" alt="img">-->
-		<!--								<div class="overlay"></div>-->
-		<!--								<div class="ck_gallery_cont_wrapper float_left">-->
-		<!--									<h3>Cherry Vanilla</h3>-->
-		<!--									<a href="images/product/kulfi/chikoo-kulfi.jpg" data-lightbox="gallery"><i class="flaticon-search"></i></a>-->
-		<!--								</div>-->
-		<!--							</div>-->
-		<!--						</div>-->
-		<!--						<div class="item">-->
-		<!--							<div class="ck_gallery_box_main_wrapper float_left">-->
-		<!--								<img src="images/product/ice-cream/gulab-jamun.jpg" alt="img">-->
-		<!--								<div class="overlay"></div>-->
-		<!--								<div class="ck_gallery_cont_wrapper float_left">-->
-		<!--									<h3>Cherry Vanilla</h3>-->
-		<!--									<a href="images/product/ice-cream/gulab-jamun.jpg" data-lightbox="gallery"><i class="flaticon-search"></i></a>-->
-		<!--								</div>-->
-		<!--							</div>-->
-		<!--						</div>-->
-		<!--						<div class="item">-->
-		<!--							<div class="ck_gallery_box_main_wrapper float_left">-->
-		<!--								<img src="images/product/cornetto/red-peru.jpg" alt="img">-->
-		<!--								<div class="overlay"></div>-->
-		<!--								<div class="ck_gallery_cont_wrapper float_left">-->
-		<!--									<h3>Cherry Vanilla</h3>-->
-		<!--									<a href="images/product/cornetto/red-peru.jpg" data-lightbox="gallery"><i class="flaticon-search"></i></a>-->
-		<!--								</div>-->
-		<!--							</div>-->
-		<!--						</div>-->
-		<!--						<div class="item">-->
-		<!--							<div class="ck_gallery_box_main_wrapper float_left">-->
-		<!--								<img src="images/product/kulfi/malai-kulfi.jpg" alt="img">-->
-		<!--								<div class="overlay"></div>-->
-		<!--								<div class="ck_gallery_cont_wrapper float_left">-->
-		<!--									<h3>Cherry Vanilla</h3>-->
-		<!--									<a href="images/product/kulfi/malai-kulfi.jpg" data-lightbox="gallery"><i class="flaticon-search"></i></a>-->
-		<!--								</div>-->
-		<!--							</div>-->
-		<!--						</div>-->
-		<!--					</div>-->
-		<!--					<div class="ck_offer_btn ck_gallery_btn float_left">	<a href="product.php">Read More</a>-->
-		<!--					</div>-->
-		<!--				</div>-->
-		<!--			</div>-->
-		<!--		</div>-->
-		<!--	</div>-->
-		<!--</div>-->
-
-
-
-		<!-- <div class="ck_team_main_wrapper section animated-row float_left" data-section="section6">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-12 align-self-center">
-						<div class="row">
-							<div class="col-md-12">
-								<div class="ck_offer_img_cont_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="ck_heading_wrapper ck_heading_center_wrapper float_left">
-										<h4>Best Team</h4>
-										<h3>Ice Cream Makers</h3>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-12">
-								<div class="ck_team_slider_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="owl-carousel owl-theme">
-										<div class="item">
-											<div class="ck_team_img_wrapper float_left">
-												<img src="images/t1.png" alt="img">
-												<div class="ck_team_img_cont_wrapper float_left">
-													<h3><a href="#">John Smith</a></h3>
-													<p>Maker</p>
-													<ul>
-														<li><a href="#"><i class="fa fa-facebook-f"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-twitter"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-pinterest-p"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-google-plus"></i></a>
-														</li>
-													</ul>
-												</div>
-											</div>
-										</div>
-										<div class="item">
-											<div class="ck_team_img_wrapper float_left">
-												<img src="images/t2.png" alt="img">
-												<div class="ck_team_img_cont_wrapper float_left">
-													<h3><a href="#">John Smith</a></h3>
-													<p>Maker</p>
-													<ul>
-														<li><a href="#"><i class="fa fa-facebook-f"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-twitter"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-pinterest-p"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-google-plus"></i></a>
-														</li>
-													</ul>
-												</div>
-											</div>
-										</div>
-										<div class="item">
-											<div class="ck_team_img_wrapper float_left">
-												<img src="images/t3.png" alt="img">
-												<div class="ck_team_img_cont_wrapper float_left">
-													<h3><a href="#">John Smith</a></h3>
-													<p>Maker</p>
-													<ul>
-														<li><a href="#"><i class="fa fa-facebook-f"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-twitter"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-pinterest-p"></i></a>
-														</li>
-														<li><a href="#"><i class="fa fa-google-plus"></i></a>
-														</li>
-													</ul>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div> -->
-
-		<!-- <div class="ck_testi_main_wrapper section animated-row float_left" data-section="section7">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-12 align-self-center">
-						<div class="row">
-							<div class="col-md-12">
-								<div class="ck_offer_img_cont_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="ck_heading_wrapper ck_heading_center_wrapper float_left">
-										<h4>Check out our client’s</h4>
-										<h3>Testimonial Words</h3>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-12">
-								<div class="ck_testi_slider_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="owl-carousel owl-theme">
-										<div class="item">
-											<div class="ck_testi_slider_main_box_wrapper float_left">
-												<div class="ck_testi_slide_img_wrapper">
-													<img src="images/testimomial/avtar.jpg" alt="img">
-												</div>
-												<div class="ck_testi_slide_img_cont_wrapper">
-													<h4>Name Surname <span>[ Director ]</span></h4>
-													<p>In collaboration with public partners, lBusiness connects local businesses and job-seeking residents withresources. Our range of programs offers every service from talent recruiting and career development to clinical case mancollaboration</p>
-
-													<div class="ck_testi_title_line">
-														<img src="images/icon/quote.png" alt="img">
-													</div>
-												</div>
-											</div>
-										</div>
-										<div class="item">
-											<div class="ck_testi_slider_main_box_wrapper float_left">
-												<div class="ck_testi_slide_img_wrapper">
-													<img src="images/testimomial/avtar.jpg" alt="img">
-												</div>
-												<div class="ck_testi_slide_img_cont_wrapper">
-													<h4>Name Surname <span>[ Director ]</span></h4>
-													<p>In collaboration with public partners, lBusiness connects local businesses and job-seeking residents withresources. Our range of programs offers every service from talent recruiting and career development to clinical case mancollaboration</p>
-
-													<div class="ck_testi_title_line">
-														<img src="images/icon/quote.png" alt="img">
-													</div>
-												</div>
-											</div>
-										</div>
-										<div class="item">
-											<div class="ck_testi_slider_main_box_wrapper float_left">
-												<div class="ck_testi_slide_img_wrapper">
-													<img src="images/testimomial/avtar.jpg" alt="img">
-												</div>
-												<div class="ck_testi_slide_img_cont_wrapper">
-													<h4>Name Surname <span>[ Director ]</span></h4>
-													<p>In collaboration with public partners, lBusiness connects local businesses and job-seeking residents withresources. Our range of programs offers every service from talent recruiting and career development to clinical case mancollaboration</p>
-
-													<div class="ck_testi_title_line">
-														<img src="images/icon/quote.png" alt="img">
-													</div>
-												</div>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div> -->
-
-		<!-- <div class="ck_blog_main_wrapper section animated-row float_left" data-section="section15">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-12 align-self-center">
-						<div class="row">
-							<div class="col-md-12">
-								<div class="ck_offer_img_cont_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="ck_heading_wrapper ck_heading_center_wrapper float_left">
-										<h4>Ladachi Kulfi</h4>
-										<h3>Latest News</h3>
-									</div>
-								</div>
-							</div>
-							<div class="col-md-12">
-								<div class="ck_blog_slider_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="owl-carousel owl-theme">
-										<div class="item">
-											<div class="et_left_news_wrapper">
-												<div class="et_left_img_news2">
-													<div class="et_left_img_overlay"></div>
-
-												</div>
-												<div class="et_left_cont_news">
-													<h4>News</h4>
-													<h3>Headline</h3>
-													<h5>29-Jan-2020</h5>
-													<p>This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet.</p>
-													<h2>  </h2>
-												</div>
-											</div>
-										</div>
-										<div class="item">
-											<div class="et_left_news_wrapper">
-												<div class="et_left_img_news2 et_left_img_news22">
-													<div class="et_left_img_overlay"></div>
-
-												</div>
-												<div class="et_left_cont_news">
-													<h4>News</h4>
-													<h3>Headline</h3>
-													<h5>29-Jan-2020</h5>
-													<p>This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet.</p>
-													  </h2>
-												</div>
-											</div>
-										</div>
-
-									</div>
-								</div>
-							</div>
-
-						</div>
-					</div>
-				</div>
-			</div>
-		</div> -->
-
-
-
-		<div class="ck_contact_main_wrapper section animated-row float_left" data-section="section10">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-12 align-self-center">
-						<div class="row">
-							<div class="col-md-12">
-								<div class="ck_offer_img_cont_wrapper ck_contaact_img_cont_wrapper float_left animate" data-animate="fadeInUp">
-									<div class="ck_heading_wrapper ck_heading_center_wrapper float_left">
-										<h4>if any query</h4>
-										<h3>Contact Details</h3>
-									</div>
-								</div>
-							</div>
-							<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 animate" data-animate="fadeInUp">
-								<div class="contact_details_wrapper">
-									<div class="ck_contac_img_wrapper">
-										<img src="images/main-images/e1.png" alt="img">
-									</div>
-									<div class="contact_details_content">
-										<div class="contact_heading"> <span>Address:</span>
-										</div>
-										<div class="contact_details">
-											<span>R S PAPAL MARKETING PVT. LTD., <br/>
-											 Regd. Office : 101, Lake Breeze S. NO 50/3,<br>
-		                                    Varkhade Nagar, Katraj,<br>
-		                                    Pune 411046
-											</span>
-										</div>
-
-
-										<!-- <div class="contact_heading"> <span>Office:</span>
-										</div>
-										<div class="contact_details"> <span>Dewas, M.P.  India 455001</span>
-										</div> -->
-									</div>
-									<!-- contact_details_content end-->
-									<!-- contact_details_content start-->
-									<div class="contact_details_content">
-										<div class=""> <span>Toll Free Number:</span> &nbsp; &nbsp; <a href="tel:18002103696">1800 210 3696</a>
-										</div>
-
-										<div class=""> <span>Email:</span> &nbsp; &nbsp;  <a href="mailto:info@papalgroup.com">info@papalgroup.com</a>
-										</div>
-
-									</div>
-									<!-- contact_details_content end-->
-								</div>
-							</div>
-							<div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 animate" data-animate="fadeInUp">
-								<div class="ck_contac_map_wrapper">
-									<!-- <iframe src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d60546.54501999366!2d73.80309042440162!3d18.4764528331701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d18.467876399999998!2d73.80661599999999!4m5!1s0x3bc2ea96ee15f069%3A0x3236ed2e91879eb9!2s636%2C%20Pushpam%20Colony%2C%20Bibwewadi%2C%20Pune%2C%20Maharashtra%20411037!3m2!1d18.469461499999998!2d73.8691546!5e0!3m2!1sen!2sin!4v1612870783338!5m2!1sen!2sin" frameborder="0" style="border:0; width: 100%; height: 423px;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe> -->
-
-									<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60555.079945239144!2d73.79989262430789!3d18.452265886781543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2ebd62bb9b111%3A0xdfa7c2b9c5ee6479!2sR%20S%20Papal%20Group%20Head%20Office!5e0!3m2!1sen!2sin!4v1644319742475!5m2!1sen!2sin" style="border:0; width: 100%; height: 423px;" allowfullscreen="" loading="lazy"></iframe>
-
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-
-
-	<?php include("includes/footer.php"); ?>
-	<!-- Popup Overlay -->
-<div id="popupOverlay" class="popup-overlay">
-  <div class="popup-box">
-    
-    <!-- Clickable Image -->
-    <a href="https://www.ladachikulfi.com/" target="_blank">
-      <img src="images/order-now-img.png" alt="Shop Now">
-    </a>
-
-    <!-- Close Button -->
-    <span class="close-btn" onclick="closePopup()">×</span>
-    
-  </div>
+    <section class="hero wrap">
+        <div class="copy">
+            <div class="label">Ladachi Kulfi</div>
+            <h1>From Pune,<br><em>with kulfi.</em></h1>
+            <p>Pick a kulfi straight off the stick, share a plate of scoops or sip your way through a tall, creamy mastani.</p>
+            <div class="actions"><a class="pill" href="#menu">Explore the menu <span>↓</span></a><a class="text" href="#story">Our story</a></div>
+        </div>
+        <div class="showcase" aria-label="Featured desserts">
+            <div class="plate">
+                <svg aria-hidden="true" viewBox="0 0 600 460">
+                    <defs><path id="star" d="M0 -26 Q2 -2 20 0 Q2 2 0 26 Q-2 2 -20 0 Q-2 -2 0 -26"/></defs>
+                    <use href="#star" x="77" y="77"/><use href="#star" transform="translate(112 50) scale(.5)"/>
+                    <use href="#star" x="510" y="370"/><use href="#star" transform="translate(544 344) scale(.55)"/>
+                    <path fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" d="M500 58l15 -27 M518 73l34 -16 M529 95l24 1"/>
+                </svg>
+                <img id="dessert" src="images/main-images/ice1.png" alt="Two kulfis with pistachios and almonds" fetchpriority="high">
+            </div>
+            <div class="controls">
+                <button aria-label="Previous dessert" data-step="-1">←</button>
+                <strong id="caption" aria-live="polite">Pista Kulfi</strong>
+                <button aria-label="Next dessert" data-step="1">→</button>
+            </div>
+        </div>
+    </section>
+    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32Q160 -8 360 31T740 34T1100 35T1440 24V80H0Z"/></svg>
 </div>
-  <script src="js/popup.js"></script>
+<section class="wrap block" id="menu">
+    <div class="label">The menu</div>
+    <div class="row"><h2>Find your favourite</h2><a class="text" href="product.php">View all products ↗</a></div>
+    <div class="grid">
+    <?php foreach ([
+        'Kulfi' => ['kulfi/kulfi-4','A rainbow of kulfis on sticks'],
+        'Mastani' => ['mastani/mastani-1','Pink mastani topped with ice cream'],
+        'Scoops' => ['scoop-ice-cream/scoop-1','Orange ice cream in brass bowls'],
+        'Special dishes' => ['ice-cream/Special-Dish-1','Colourful scoops with fruit and chocolate']
+    ] as $title => [$photo, $alt]): ?>
+        <a class="tile" href="images/product/<?= $photo ?>.jpg">
+            <img loading="lazy" src="images/product/<?= $photo ?>.jpg" alt="<?= $alt ?>">
+            <strong><?= $title ?> <span aria-hidden="true">⤢</span></strong>
+        </a>
+    <?php endforeach ?>
+    </div>
+</section>
+<section class="wrap block split" id="story">
+    <img loading="lazy" src="images/product/kulfi/kulfi-1.jpg" alt="Guava kulfi served with slices of fresh guava">
+    <div><div class="label">Our story</div>
+    <h2>It started with a kulfi stick.</h2>
+    <p>Rahul Papal grew Ladachi Kulfi in Pune by experimenting with a familiar favourite. Today, you’ll find fruit kulfis alongside nutty classics, colourful scoops and Pune’s beloved mastani.</p>
+    <a class="text" href="about.php">Read our story ↗</a></div>
+</section>
+<section class="partner">
+    <div class="wrap split">
+        <div><div class="label">Franchise opportunities</div>
+        <h2>Bring Ladachi Kulfi to your city.</h2>
+        <p>Tell us where you’d like to open a shop. Our team will get in touch to discuss the next steps.</p>
+        <div class="actions"><a class="pill" href="franchise.php" data-enquire>Enquire now <span>↗</span></a>
+        <a class="text" href="ladachi-kulfi-franchise-manual.pdf">Franchise manual (PDF)</a></div></div>
+        <img src="images/main-images/ice3.png" alt="Ladachi Kulfi ice cream cart">
+    </div>
+</section>
+</main>
+<footer>
+    <div class="wrap">
+        <div class="row"><h2>Get in touch</h2><a href="tel:18002103696">1800 210 3696</a><a href="mailto:info@papalgroup.com">info@papalgroup.com</a></div>
+        <div class="row"><a href="https://www.google.com/maps/search/?api=1&amp;query=101+Lake+Breeze+Varkhade+Nagar+Katraj+Pune+411046">101, Lake Breeze, Varkhade Nagar, Katraj, Pune 411046 ↗</a>
+        <a href="https://instagram.com/ladachi.kulfi_official">Instagram ↗</a>
+        <a href="https://www.facebook.com/लाडाची-कुल्फी-2625418387598859/">Facebook ↗</a>
+        <small>© <?= date('Y') ?> Ladachi Kulfi</small></div>
+    </div>
+</footer>
+<dialog id="enquiry" aria-labelledby="enquiry-title">
+    <button class="close" aria-label="Close enquiry">×</button>
+    <h2 id="enquiry-title">Franchise enquiry</h2>
+    <form action="js/franchise-enquiry.php" method="post">
+        <label>Your name<input name="name" autocomplete="name" maxlength="150" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" maxlength="255" required></label>
+        <label>Mobile number<input type="tel" name="mobile" autocomplete="tel" maxlength="20" required></label>
+        <label>City<input name="city" autocomplete="address-level2" maxlength="100" required></label>
+        <label>Message<textarea name="message" maxlength="5000" required></textarea></label>
+        <button class="pill">Send enquiry <span>→</span></button>
+    </form>
+</dialog>
+<dialog id="photo" aria-label="Product photo"><button class="close" aria-label="Close photo">×</button><img alt=""></dialog>
 </body>
-
 </html>
