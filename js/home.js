@@ -12,8 +12,8 @@ document.addEventListener('keydown', event => {
 });
 
 const slides = [
-    ['ice1', 'Pista Kulfi', 'Two kulfis with pistachios and almonds'],
-    ['ice2', 'Ice Cream Cone', 'Pink ice cream in a waffle cone']
+    ['red-peru.webp', 'Red Peru Kulfi', 'Ladachi Red Peru kulfi with pink guava on a gold platter'],
+    ['ice2.png', 'Ice Cream Cone', 'Pink ice cream in a waffle cone']
 ];
 let current = 0;
 const dessert = document.querySelector('#dessert');
@@ -21,7 +21,7 @@ document.querySelectorAll('[data-step]').forEach(button => {
     button.onclick = () => {
         current = (current + Number(button.dataset.step) + slides.length) % slides.length;
         const [file, title, alt] = slides[current];
-        dessert.src = 'images/main-images/' + file + '.png';
+        dessert.src = 'images/main-images/' + file;
         dessert.alt = alt;
         document.querySelector('#caption').textContent = title;
     };

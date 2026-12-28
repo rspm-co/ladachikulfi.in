@@ -7,7 +7,7 @@
     <meta name="description" content="Explore Ladachi Kulfi’s kulfis, mastanis, ice cream scoops and special dishes. Meet the Pune team and enquire about opening a franchise.">
     <link rel="icon" href="images/logo/favicon.png">
     <link rel="stylesheet" href="css/home.css">
-    <script defer src="js/home.js"></script>
+    <script defer src="js/home.js?v=red-peru"></script>
 </head>
 <body>
 <main><div class="intro">
@@ -39,11 +39,11 @@
                     <use href="#star" x="510" y="370"/><use href="#star" transform="translate(544 344) scale(.55)"/>
                     <path fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" d="M500 58l15 -27 M518 73l34 -16 M529 95l24 1"/>
                 </svg>
-                <img id="dessert" src="images/main-images/ice1.png" alt="Two kulfis with pistachios and almonds" fetchpriority="high">
+                <img id="dessert" src="images/main-images/red-peru.webp" alt="Ladachi Red Peru kulfi with pink guava on a gold platter" fetchpriority="high">
             </div>
             <div class="controls">
                 <button aria-label="Previous dessert" data-step="-1">←</button>
-                <strong id="caption" aria-live="polite">Pista Kulfi</strong>
+                <strong id="caption" aria-live="polite">Red Peru Kulfi</strong>
                 <button aria-label="Next dessert" data-step="1">→</button>
             </div>
         </div>
