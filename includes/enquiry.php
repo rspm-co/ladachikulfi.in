@@ -17,6 +17,10 @@ function respond(int $status, string $message): void
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['received'])) {
+        if (!CONTACT_FORM) {
+            require __DIR__ . '/franchise-thanks.php';
+            exit;
+        }
         respond(200, 'Thank you! We have received your enquiry.');
     }
     header('Allow: POST, GET');
