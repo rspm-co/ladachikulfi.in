@@ -7,21 +7,14 @@ header('Cache-Control: no-store');
 function respond(int $status, string $message): void
 {
     http_response_code($status);
-    echo '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">
-          <title>Enquiry | Ladachi Kulfi</title>
-          <main style="max-width:32rem;margin:12vh auto;padding:1rem;font:18px/1.6 system-ui">
-          <h1>Ladachi Kulfi</h1><p>', $message, '</p>
-          <a href="../', CONTACT_FORM ? 'contact.php' : 'franchise.php', '">Return to form</a></main>';
+    require __DIR__.'/receipt.php';
     exit;
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     if ($_SERVER['REQUEST_METHOD'] === 'GET' && isset($_GET['received'])) {
-        if (!CONTACT_FORM) {
-            require __DIR__ . '/franchise-thanks.php';
-            exit;
-        }
-        respond(200, 'Thank you! We have received your enquiry.');
+        respond(200, CONTACT_FORM ? 'We have received your message.' :
+            'We have received your franchise enquiry. Our team will contact you to discuss the next steps.');
     }
     header('Allow: POST, GET');
     respond(405, 'Please use the enquiry form.');

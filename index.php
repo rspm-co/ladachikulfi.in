@@ -1,29 +1,9 @@
-<!doctype html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ladachi Kulfi | Kulfi, Mastani &amp; Ice Cream in Pune</title>
-    <meta name="description" content="Explore Ladachi Kulfi’s kulfis, mastanis, ice cream scoops and special dishes. Meet the Pune team and enquire about opening a franchise.">
-    <link rel="icon" href="images/logo/favicon.png">
-    <link rel="stylesheet" href="css/home.css?v=franchise-center">
-    <script defer src="js/home.js?v=red-peru"></script>
-</head>
-<body>
-<main><div class="intro">
-    <header class="wrap">
-        <a href="index.php" aria-label="Ladachi Kulfi home"><img class="logo" src="images/logo/logo.png" alt="Ladachi Kulfi"></a>
-        <nav id="links" aria-label="Main">
-            <a href="index.php" aria-current="page">Home</a>
-            <a href="#menu">Our menu</a>
-            <a href="#story">Our story</a>
-            <a href="award.php">Awards</a>
-            <a href="contact.php">Contact</a>
-        </nav>
-        <a class="pill" href="franchise.php" data-enquire>Open a franchise <span>↗</span></a>
-        <button id="toggle" aria-controls="links" aria-expanded="false" aria-label="Toggle menu">☰</button>
-    </header>
-
+<?php
+$page = 'index';
+$title = 'Kulfi, Mastani &amp; Ice Cream in Pune';
+$description = 'Explore our kulfis, mastanis and scoops. Meet the Pune team and enquire about opening a franchise.';
+require __DIR__.'/includes/site-head.php';
+?>
     <section class="hero wrap">
         <div class="copy">
             <div class="label">Ladachi Kulfi</div>
@@ -48,8 +28,12 @@
             </div>
         </div>
     </section>
-    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32Q160 -8 360 31T740 34T1100 35T1440 24V80H0Z"/></svg>
-</div>
+    <div class="wrap flavours" role="group" aria-label="Choose a kulfi flavour">
+    <?php foreach (require __DIR__.'/includes/flavours.php' as $slug=>$name): ?>
+        <button data-flavour="<?= $slug ?>" aria-pressed="<?= $slug==='red-peru'?'true':'false' ?>"><?= $name ?></button>
+    <?php endforeach ?>
+    </div>
+    <?php require __DIR__.'/includes/wave.php'; ?>
 <section class="wrap block" id="menu">
     <div class="label">The menu</div>
     <div class="row"><h2>Find your favourite</h2><a class="text" href="product.php">View all products ↗</a></div>
@@ -74,37 +58,4 @@
     <p>Rahul Papal grew Ladachi Kulfi in Pune by experimenting with a familiar favourite. Today, you’ll find fruit kulfis alongside nutty classics, colourful scoops and Pune’s beloved mastani.</p>
     <a class="text" href="about.php">Read our story ↗</a></div>
 </section>
-<section class="partner">
-    <div class="wrap">
-        <div><div class="label">Franchise opportunities</div>
-        <h2>Bring Ladachi Kulfi to your city.</h2>
-        <p>Tell us where you’d like to open a shop. Our team will get in touch to discuss the next steps.</p>
-        <div class="actions"><a class="pill" href="franchise.php" data-enquire>Enquire now <span>↗</span></a>
-        <a class="text" href="ladachi-kulfi-franchise-manual.pdf">Franchise manual (PDF)</a></div></div>
-    </div>
-</section>
-</main>
-<footer>
-    <div class="wrap">
-        <div class="row"><h2>Get in touch</h2><a href="tel:18002103696">1800 210 3696</a><a href="mailto:info@papalgroup.com">info@papalgroup.com</a></div>
-        <div class="row"><a href="https://www.google.com/maps/search/?api=1&amp;query=101+Lake+Breeze+Varkhade+Nagar+Katraj+Pune+411046">101, Lake Breeze, Varkhade Nagar, Katraj, Pune 411046 ↗</a>
-        <a href="https://instagram.com/ladachi.kulfi_official">Instagram ↗</a>
-        <a href="https://www.facebook.com/लाडाची-कुल्फी-2625418387598859/">Facebook ↗</a>
-        <small>© <?= date('Y') ?> Ladachi Kulfi</small></div>
-    </div>
-</footer>
-<dialog id="enquiry" aria-labelledby="enquiry-title">
-    <button class="close" aria-label="Close enquiry">×</button>
-    <h2 id="enquiry-title">Franchise enquiry</h2>
-    <form action="js/franchise-enquiry.php" method="post">
-        <label>Your name<input name="name" autocomplete="name" maxlength="150" required></label>
-        <label>Email<input type="email" name="email" autocomplete="email" maxlength="255" required></label>
-        <label>Mobile number<input type="tel" name="mobile" autocomplete="tel" maxlength="20" required></label>
-        <label>City<input name="city" autocomplete="address-level2" maxlength="100" required></label>
-        <label>Message<textarea name="message" maxlength="5000" required></textarea></label>
-        <button class="pill">Send enquiry <span>→</span></button>
-    </form>
-</dialog>
-<dialog id="photo" aria-label="Product photo"><button class="close" aria-label="Close photo">×</button><img alt=""></dialog>
-</body>
-</html>
+<?php require __DIR__.'/includes/site-foot.php'; ?>

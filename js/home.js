@@ -11,19 +11,30 @@ document.addEventListener('keydown', event => {
     if (event.key === 'Escape') menu(false);
 });
 
-const slides = [
-    ['red-peru.webp', 'Red Peru Kulfi', 'Ladachi Red Peru kulfi with pink guava on a gold platter'],
-    ['ice2.png', 'Ice Cream Cone', 'Pink ice cream in a waffle cone']
-];
-let current = 0;
+const flavours = [...document.querySelectorAll('[data-flavour]')];
 const dessert = document.querySelector('#dessert');
+let current = 0;
+function showFlavour(index) {
+    current = (index + flavours.length) % flavours.length;
+    const selected = flavours[current];
+    const caption = selected.textContent + ' Kulfi';
+    dessert.src = 'images/main-images/' + selected.dataset.flavour + '.webp';
+    dessert.alt = 'Ladachi ' + caption + ' on a gold platter';
+    document.querySelector('#caption').textContent = caption;
+    flavours.forEach(button => button.setAttribute('aria-pressed', String(button === selected)));
+}
+flavours.forEach((button, index) => button.onclick = () => showFlavour(index));
 document.querySelectorAll('[data-step]').forEach(button => {
+    button.onclick = () => showFlavour(current + Number(button.dataset.step));
+});
+const filters = document.querySelectorAll('[data-filter]');
+filters.forEach(button => {
     button.onclick = () => {
-        current = (current + Number(button.dataset.step) + slides.length) % slides.length;
-        const [file, title, alt] = slides[current];
-        dessert.src = 'images/main-images/' + file;
-        dessert.alt = alt;
-        document.querySelector('#caption').textContent = title;
+        const chosen = button.dataset.filter;
+        filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        document.querySelectorAll('[data-category]').forEach(section => {
+            section.hidden = chosen !== 'all' && chosen !== section.dataset.category;
+        });
     };
 });
 

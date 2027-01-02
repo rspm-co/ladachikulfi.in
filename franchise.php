@@ -1,124 +1,19 @@
-
-<!DOCTYPE html>
-
-<html lang="zxx">
-
-
-<head>
-	<meta charset="utf-8" />
-	<title>Ladachi Kulfi</title>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
-	<meta name="MobileOptimized" content="320" />
-
-	<link rel="stylesheet" type="text/css" href="css/animate.css" />
-	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-	<link rel="stylesheet" type="text/css" href="css/fonts.css" />
-	<link rel="stylesheet" type="text/css" href="css/flaticon.css" />
-	<link rel="stylesheet" type="text/css" href="css/fullpage.min.css" />
-	<link rel="stylesheet" type="text/css" href="css/demo.css" />
-	<link rel="stylesheet" type="text/css" href="css/owl.carousel.css" />
-	<link rel="stylesheet" type="text/css" href="css/owl.theme.default.css" />
-	<link rel="stylesheet" type="text/css" href="css/magnific-popup.css" />
-
-	<link href="font-awesome/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="stylesheet" type="text/css" href="css/style.css" />
-	<link rel="stylesheet" type="text/css" href="css/responsive.css" />
-	<link href="css/lightbox.css" rel="stylesheet" media="screen">
-	<link rel="shortcut icon" type="image/png" href="images/logo/favicon.png" />
-	<link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap" rel="stylesheet">
-</head>
-
-<body class="demo-3">
-	
-<?php include("includes/header.php"); ?> 
-	
-	<!-- ck navigation wrapper End -->
-	<!-- ck fullpage wrapper start -->
-	<div id="fullpage" class="fullpage-default">
-		
-          <div class="" style="padding-top: 80px;">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12">
-					<div class="ck_contact_inner_heading_wrapper float_left"  style="padding-bottom: 5px;">
-						 
-						<h3 style="color: #fff;">Franchise Enquiry</h3>
-					</div>
-				</div>
-				<div class="col-lg-8 offset-lg-2 col-md-12 col-sm-12 col-12">
-                    <form method="post" action="js/franchise-enquiry.php">
-                        <div class="row">
-                            <div class="col-lg-12 col-md-12">
-                                <div class="form-pos contect_form1">
-                                    <div class="form-group i-name">
-
-                                    <input type="text" class="form-control require" name="name" required="required" placeholder="Name">
-
-                                    </div>
-                                </div>
-                            </div>
-                          
-                            <!-- /.col-md-12 -->
-                            <div class="col-lg-12 col-md-12">
-                                <div class="form-e">
-                                    <div class="form-group i-email contect_form1">
-                                    <input type="email" class="form-control require" name="email" required="required" placeholder="Email" data-valid="email" data-error="Email should be valid.">
-
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- /.col-md-12 -->
-                            <div class="col-lg-12 col-md-12">
-                                <div class="form-e">
-                                    <div class="form-group i-email contect_form1">
-                                    <input type="text" class="form-control require" name="mobile" placeholder="Mobile Number" required="required">
-
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- /.col-md-12 -->
-                            <div class="col-lg-12 col-md-12">
-                                <div class="form-s">
-                                    <div class="form-group i-subject contect_form1">
-                                    <input type="text" class="form-control require" name="city" placeholder="City" required="required">
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- /.col-md-12 -->
-                            <div class="col-md-12">
-                                <div class="form-m">
-                                    <div class="form-group i-message contect_form1">
-
-                                        <textarea class="form-control require" name="message" required="required" rows="2" id="messageTen" placeholder="Message"></textarea>
-
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- /.col-md-12 -->
-                            <div class="col-md-12">
-                                <div class="tb_es_btn_div">
-                                    <div class="response"></div>
-                                    <div class="tb_es_btn_wrapper conatct_btn2 cont_bnt">
-                                    <button type="submit" value="submit" class="franchise-submit">Send</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-			</div>
-		</div>
-	</div>
-        
-	</div>
-
-    
-
-	
-	<?php include("includes/footer.php"); ?> 
-	
-</body>
-
-</html>
+<?php
+$page = 'franchise';
+$title = 'Open a franchise';
+$description = 'Download the Ladachi Kulfi franchise manual and enquire about opening a shop in your city.';
+require __DIR__.'/includes/site-head.php';
+?>
+<section class="wrap feature reach">
+    <div><div class="label">Franchise opportunities</div><h1>Bring Ladachi<br>to <em>your city.</em></h1>
+    <p>Which neighbourhood do you have in mind? Tell us about your plans and our team will get in touch.</p>
+    <a class="text" href="ladachi-kulfi-franchise-manual.pdf">Read the franchise manual (PDF) ↗</a>
+    <img class="small-product" src="images/main-images/mango.webp" alt="Mango kulfi with fresh mango"></div>
+    <div class="paper"><h2>Franchise enquiry</h2><?php require __DIR__.'/includes/franchise-form.php'; ?></div>
+</section>
+<?php require __DIR__.'/includes/wave.php'; ?>
+<section class="wrap block"><div class="label">Before you apply</div><h2>Common questions</h2>
+<details><summary>What should I include in my message?</summary><p>Share your preferred city, locality and any details about a potential shop. You can also include questions for the team.</p></details>
+<details><summary>How can I discuss costs and space?</summary><p>Read the <a class="text" href="ladachi-kulfi-franchise-manual.pdf">franchise manual</a> or call <a class="text" href="tel:18002103696">1800 210 3696</a> to discuss your location.</p></details>
+<details><summary>What happens after I submit?</summary><p>Once you see the confirmation page, our team has your enquiry and can contact you using the details you provided.</p></details></section>
+<?php require __DIR__.'/includes/site-foot.php'; ?>
